@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BankStatementApi.Tests/BankStatementApi.Tests.csproj" />
+  <Project Path="BankStatementApi/BankStatementApi.csproj" />
+</Solution>
